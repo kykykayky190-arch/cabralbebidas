@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Cabral Bebidas - Delivery</title>
+
+<style>
+    /* Botão flutuante WhatsApp */
+#whatsFlutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366; /* Verde WhatsApp */
+    padding: 12px 18px;
+    color: white;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    box-shadow: 0 0 20px #ff6a00; /* Neon laranja */
+    z-index: 1000;
+    transition: 0.25s;
+}
+
+#whatsFlutuante:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #ff8c3a;
+}
+
+ 
+    body {
+        background: linear-gradient(180deg, #0d0d0d, #1a0a00);
+        color: #fff;
+        font-family: Arial;
+        margin: 0;
+        padding: 0;
+    }
+
+   
+    header {
+        background: #ff6a00;
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        color: #000;
+        text-shadow: 0 0 20px #ff6a00, 0 0 40px #ff6a00;
+        box-shadow: 0 0 25px #ff6a00;
+        animation: brilhoHeader 2s infinite alternate;
+    }
+
+    @keyframes brilhoHeader {
+        0% { box-shadow: 0 0 10px #ff6a00; }
+        100% { box-shadow: 0 0 40px #ff6a00; }
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h2 {
+        color: #ff6a00;
+        text-shadow: 0 0 12px #ff6a00, 0 0 25px #ff6a00;
+        font-weight: bold;
+        margin-top: 25px;
+    }
+
+
+    .produto {
+        background: #1a1a1a;
+        border: 2px solid #ff6a00;
+        padding: 12px;
+        margin-bottom: 12px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px #ff6a00;
+        transition: 0.3s;
+    }
+
+    .produto:hover {
+        box-shadow: 0 0 25px #ff6a00;
+        transform: scale(1.02);
+    }
+
+    button {
+        background: #ff6a00;
+        border: none;
+        padding: 10px 18px;
+        color: #000;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        box-shadow: 0 0 15px #ff6a00;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff8c32;
+        box-shadow: 0 0 25px #ff6a00, 0 0 40px #ff6a00;
+        transform: scale(1.05);
+    }
+
+    #carrinhoBox {
+        background: #1a1a1a;
+        border: 2px solid #ff6a00;
+        padding: 15px;
+        margin-top: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 20px #ff6a00;
+        animation: brilhoCaixa 2s infinite alternate;
+    }
+
+    @keyframes brilhoCaixa {
+        0% { box-shadow: 0 0 10px #ff6a00; }
+        100% { box-shadow: 0 0 30px #ff6a00; }
+    }
+
+    select, input {
+        padding: 10px;
+        width: 95%;
+        margin-top: 10px;
+        border-radius: 6px;
+        border: 1px solid #ff6a00;
+        background: #111;
+        color: white;
+        box-shadow: 0 0 10px #ff6a00;
+        transition: 0.3s;
+    }
+
+    select:hover, input:hover {
+        box-shadow: 0 0 20px #ff6a00;
+    }
+
+    footer {
+        margin-top: 40px;
+        text-align: center;
+        padding: 15px;
+        background: #0d0d0d;
+        color: #ff6a00;
+        text-shadow: 0 0 12px #ff6a00;
+        box-shadow: 0 0 20px #ff6a00;
+    }
+
+    footer a {
+        text-decoration: none;
+        color: #ff6a00;
+        font-weight: bold;
+        text-shadow: 0 0 15px #ff6a00;
+    }
+
+</style>
+
+</head>
+<body>
+    <a id="whatsFlutuante" 
+   href="https://wa.me/5511954342458?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20pedido!" 
+   target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+         alt="WhatsApp" 
+         style="width:28px;">
+    WhatsApp
+</a>
+
+
+<header>🔥 CABRAL BEBIDAS - DELIVERY 🔥</header>
+
+<div class="container">
+
+<h2>🍺 Cervejas</h2>
+
+<div class="produto">Skol fina — R$ 4,00 <button onclick="add('Skol fina', 4)">Adicionar</button></div>
+<div class="produto">Heineken fina — R$ 5,00 <button onclick="add('Heineken fina', 5)">Adicionar</button></div>
+<div class="produto">Amistel fina — R$ 4,00 <button onclick="add('Amistel fina', 4)">Adicionar</button></div>
+<div class="produto">Itaipava fina — R$ 4,00 <button onclick="add('Itaipava fina', 4)">Adicionar</button></div>
+<div class="produto">Budweiser fina — R$ 4,00 <button onclick="add('Bud Ice fina', 4)">Adicionar</button></div>
+<div class="produto">Império fina — R$ 4,00 <button onclick="add('Império fina', 4)">Adicionar</button></div>
+<div class="produto">Petra fina — R$ 4,00 <button onclick="add('Petra fina', 4)">Adicionar</button></div>
+
+<h2>🥃 Doses Whisky </h2>
+
+<div class="produto">Johnnie Blonde Vibe — R$ 30,00 <button onclick="add('Johnnie Blonde Vibe', 30)">Adicionar</button></div>
+<div class="produto">Johnnie Blonde + Red Bull — R$ 45,00 <button onclick="add('Johnnie Blonde + Red Bull', 45)">Adicionar</button></div>
+<div class="produto">Chivas Vibe — R$ 30,00 <button onclick="add('Chivas Vibe', 30)">Adicionar</button></div>
+<div class="produto">Chivas + Red Bull — R$ 45,00 <button onclick="add('Chivas + Red Bull', 45)">Adicionar</button></div>
+<div class="produto">Jack Daniel's Vibe — R$ 30,00 <button onclick="add('Jack Daniel\'s Vibe', 30)">Adicionar</button></div>
+<div class="produto">Jack Daniel's + Red Bull — R$ 45,00 <button onclick="add('Jack Daniel\'s + Red Bull', 45)">Adicionar</button></div>
+<div class="produto">Jack Daniel's de Mel — R$ 35,00 <button onclick="add('Jack Daniel\'s de Mel', 35)">Adicionar</button></div>
+<div class="produto">Jack Daniel's de Maçã — R$ 35,00 <button onclick="add('Jack Daniel\'s de Maçã', 35)">Adicionar</button></div>
+<div class="produto">Passaporte — R$ 15,00 <button onclick="add('Passaporte', 15)">Adicionar</button></div>
+<div class="produto">Chanceler — R$ 12,00 <button onclick="add('Chanceler', 12)">Adicionar</button></div>
+<div class="produto">Master Gold — R$ 10,00 <button onclick="add('Master Gold', 10)">Adicionar</button></div>
+
+<h2>🍸 Dose Gin — R$ 10,00</h2>
+<div class="produto">
+    <select id="saboresGin">
+        <option>Maçã Verde</option>
+        <option>Tropical</option>
+        <option>Açaí</option>
+        <option>Melancia</option>
+        <option>Morango</option>
+    </select>
+    <button onclick="addGin()">Adicionar Dose</button>
+</div>
+
+<h2>🍷 Dose de Pinga</h2>
+<div class="produto">
+    <select id="saboresPinga">
+        <option data-preco="10.00">Seleta</option>
+        <option data-preco="7.00">Maria mole</option>
+        <option data-preco="7.00">Pinga com limão</option>
+        <option data-preco="4.00">Pinga pula</option>
+        <option data-preco="7.00">Bomberinho</option>
+        <option data-preco="7.00">Kariri com mel</option>
+        <option data-preco="7.00">João da barra</option>
+        <option data-preco="6.00">Ypioca pura</option>
+        <option data-preco="6.00">Caranguejo</option>
+        <option data-preco="6.00">Pinga de minas</option>
+        <option data-preco="7.00">Dreher</option>
+        <option data-preco="8.00">Contini</option>
+        <option data-preco="8.00">Menta</option>
+    </select>
+    <button onclick="addPinga()">Adicionar Dose</button>
+</div>
+
+<h2>💨 Essência de Narguilé — R$ 10,00</h2>
+<div class="produto">
+    <select id="essencia">
+        <option>Banana Tropical</option>
+        <option>Frutas Roxas</option>
+        <option>Frutas Verdes</option>
+        <option>Happy Frutti</option>
+    </select>
+    <button onclick="addEssencia()">Adicionar</button>
+</div>
+
+<h2>🍹 Outras Bebidas</h2>
+<div class="produto">Red Bull Lata — R$ 15,00 <button onclick="add('Red Bull Lata', 15)">Adicionar</button></div>
+<div class="produto">Baily Lata — R$ 10,00 <button onclick="add('Baily Lata', 10)">Adicionar</button></div>
+<div class="produto">Guara Viton — R$ 6,00 <button onclick="add('Guara Viton', 6)">Adicionar</button></div>
+<div class="produto">Garrafa Beats — R$ 10,00 <button onclick="add('Garrafa Beats', 10)">Adicionar</button></div>
+<div class="produto">Smirnoff Ice — R$ 10,00 <button onclick="add('Smirnoff Ice', 10)">Adicionar</button></div>
+<div class="produto">Coca Cola 600ml — R$ 8,00 <button onclick="add('Coca Cola 600ml', 8)">Adicionar</button></div>
+<div class="produto">Cerveja Garrafa  — R$ 10,00 <button onclick="add('Cerveja Garrafa', 10)">Adicionar</button></div>
+<div class="produto">Catuaba — R$ 15,00 <button onclick="add('Catuaba', 15)">Adicionar</button></div>
+
+<h2>🍿 Salgadinhos</h2>
+<div class="produto">
+    <select id="saboresSalgadinhos">
+        <option data-preco="4.00">Fofura</option>
+        <option data-preco="4.00">Amendoim</option>
+        <option data-preco="0.50">Pilurito</option>
+        <option data-preco="0.25">Chiclete</option>
+    </select>
+    <button onclick="addSalgadinho()">Adicionar</button>
+</div>
+
+<h2>🔥 Extras</h2>
+
+<div class="produto">Caixinha de Seda zomo — R$ 5,00 <button onclick="add('Caixinha de Seda zomo', 5)">Adicionar</button></div>
+<div class="produto">Seda zomo solta — R$ 0,50 <button onclick="add('Seda zomo solta', 0.50)">Adicionar</button></div>
+<div class="produto">Alumínio — R$ 0,50 <button onclick="add('Alumínio', 0.50)">Adicionar</button></div>
+<div class="produto">Isqueiro — R$ 4,00 <button onclick="add('Isqueiro', 4)">Adicionar</button></div>
+
+
+<h2>🛒 Carrinho</h2>
+
+<div id="carrinhoBox">
+    <div id="carrinho"></div>
+    <strong>Total: R$ <span id="total">0</span></strong><br><br>
+    <button onclick="limparCarrinho()">Esvaziar Carrinho</button>
+</div>
+
+<h2>📍 Endereço </h2>
+
+<input id="cep" placeholder="Digite seu CEP" onblur="buscarCEP()">
+<input id="endereco" placeholder="Endereço" disabled>
+<input id="numero" placeholder="Número">
+<input id="comp" placeholder="Complemento">
+
+<h2>💳 Pagamento</h2>
+
+<select id="pagamento">
+    <option>PIX</option>
+    <option>Cartão de Crédito</option>
+    <option>Cartão de Débito</option>
+    <option>Dinheiro</option>
+    <option>Pagar na Entrega</option>
+</select>
+
+<br><br>
+
+<button onclick="finalizar()">Finalizar Pedido</button>
+
+</div>
+
+<footer>
+    Instagram: <a href="https://www.instagram.com/cabral_.bebidas/" target="_blank"><strong>@cabral_.bebidas</strong></a>
+    <br>
+    📍 Endereço da Adega: <a href="https://www.google.com/maps/search/?api=1&query=R.+Arminda+Beranger+1098+-+Pestana" target="_blank"><strong>R. Arminda Beranger 1098 - Pestana</strong></a>
+</footer>
+
+<script>
+
+let carrinho = [];
+let total = 0;
+
+function atualizar() {
+    document.getElementById("carrinho").innerHTML =
+        carrinho.map((p, i) => 
+            `${p.nome} — R$ ${p.preco.toFixed(2).replace('.', ',')} 
+            <button onclick="remover(${i})">Remover</button><br>`
+        ).join("");
+
+    document.getElementById("total").innerText = total.toFixed(2).replace('.', ',');
+}
+
+function add(nome, preco) {
+    carrinho.push({nome, preco});
+    total += preco;
+    atualizar();
+}
+
+function addGin() {
+    let sabor = document.getElementById("saboresGin").value;
+    add("Gin sabor " + sabor, 10);
+}
+
+function addPinga() {
+    let select = document.getElementById("saboresPinga");
+    let nome = select.options[select.selectedIndex].text;
+    let preco = parseFloat(select.options[select.selectedIndex].getAttribute('data-preco'));
+    add("Dose Pinga " + nome, preco);
+}
+
+function addEssencia() {
+    let sabor = document.getElementById("essencia").value;
+    add("Essência " + sabor, 10);
+}
+
+function addSalgadinho() {
+    let select = document.getElementById("saboresSalgadinhos");
+    let nome = select.options[select.selectedIndex].text;
+    let preco = parseFloat(select.options[select.selectedIndex].getAttribute('data-preco'));
+    add("Salgadinho " + nome, preco);
+}
+
+function remover(i) {
+    total -= carrinho[i].preco;
+    carrinho.splice(i, 1);
+    atualizar();
+}
+
+function limparCarrinho() {
+    carrinho = [];
+    total = 0;
+    atualizar();
+}
+
+function buscarCEP() {
+    let cep = document.getElementById("cep").value.replace(/\D/g, ''); // Remove caracteres não numéricos
+
+    if (cep.length !== 8) {
+        document.getElementById("endereco").value = "CEP inválido.";
+        document.getElementById("endereco").disabled = true;
+        return;
+    }
+
+    document.getElementById("endereco").value = "Buscando...";
+    document.getElementById("endereco").disabled = true;
+
+    fetch(`https://viacep.com.br/ws/${cep}/json/`)
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("endereco").disabled = false;
+            if (data.erro) {
+                document.getElementById("endereco").value = "CEP não encontrado.";
+            } else {
+                // Preenche o campo Endereço com Rua, Bairro e Cidade/UF
+                let fullAddress = `${data.logradouro} - ${data.bairro} (${data.localidade}/${data.uf})`;
+                document.getElementById("endereco").value = fullAddress;
+            }
+        })
+        .catch(error => {
+            document.getElementById("endereco").disabled = false;
+            document.getElementById("endereco").value = "Erro na busca do CEP.";
+        });
+}
+
+function finalizar() {
+    let cep = document.getElementById("cep").value;
+    let endereco = document.getElementById("endereco").value;
+    let numero = document.getElementById("numero").value;
+    let comp = document.getElementById("comp").value;
+
+    let forma = document.getElementById("pagamento").value;
+
+    let pedido = carrinho.map(p => `${p.nome} - R$ ${p.preco.toFixed(2).replace('.', ',')}`).join("\n");
+
+    let msg = encodeURIComponent(
+        `Olá! Gostaria de fazer um pedido:\n\n${pedido}\n\nTotal: R$ ${total.toFixed(2).replace('.', ',')}\n\nPagamento: ${forma}\n\nEndereço: ${endereco}, Nº ${numero}, ${comp}, CEP: ${cep}`
+    );
+
+    window.location.href = `https://wa.me/5511954342458?text=${msg}`;
+}
+
+</script>
+
+</body>
+</html>
